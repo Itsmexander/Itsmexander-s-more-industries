@@ -1,0 +1,2 @@
+name,id,planetary,decivRemove,script,desc,icon,order
+Protective Gear,ck_protective_condition,,TRUE,xpp.moreIndustry.Protective_gear_cond,"A massive undertaking to counter natural hazards, making the planet more habitable",/graphics/icons/markets/habitable.png,300

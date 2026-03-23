@@ -3,10 +3,8 @@
   "name": "Itsmexander's more industry",
   "author": "Itsmexander",
   "utility": false,
-  "version": { "major": '0', "minor": '1', "patch": '0' },
+  "version": { "major": '0', "minor": '1', "patch": "0hotfix1" },
   "description": "CKIndustry renamed and recompiled by Itsmexander",
   "gameVersion": "0.98a-RC5",
-  "jars": [ "jars/Itsmexander's more industry.jar" ],
-  "modPlugin": "",
-  "dependencies": [],
+  "jars": [ "jars/Itsmexander's more industry.jar" ]
 }
